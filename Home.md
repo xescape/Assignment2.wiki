@@ -57,7 +57,7 @@ Next, we will be predicting the metagenomes of each sample from the predicted ge
 
 **Question 4: What is in each of the output files?**
 
-**Question 5: Which sample appears to have the highest capacity for the EC family 1.1.1.108?**
+**Question 5: Which sample appears to have the highest capacity for the EC family 1.1.1.108? Hint: Use grep**
 
 ## Pathway inference
 
@@ -65,6 +65,6 @@ The final step is to infer pathway abundances based on the presence of gene fami
 
 The MinPath map file we're using is at ```/usr/local/picrust2/MinPath/ec2metacyc_picrust_prokaryotic.txt```. What should be the input?
 
-**Question 6: How many species in sample HMP.2.206648 is predicted to contain to the '12DICHLORETHDEG' pathway?**
+**Question 6: How many species in sample iGEM-4 is predicted to contain to the '12DICHLORETHDEG' pathway?**
 
 Congratulations, you've just analyzed your own 16S sequence data!
