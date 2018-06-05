@@ -8,7 +8,9 @@ In this part of the integrated assignment, we will be analyzing a new 16S sequen
 3. Metagenome prediction
 4. Pathway inference
 
-The same tools will be used, but the commands to use them will not be provided! One part of the exercise is to use the correct commands and parameters, and the other is to read and understand the main output files. 
+The same tools will be used, but the commands to use them will not be provided! One part of the exercise is to use the correct commands and parameters, and the other is to read and understand the main output files.
+
+We encourage you to not refer back to the commands provided in Module 3, but to read the help functions of each function instead. However, if you're stuck at any point, it will probably help. 
 
 ### Activating the conda environment
 
