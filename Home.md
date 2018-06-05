@@ -41,7 +41,7 @@ First, we will be placing our ASBs within the reference tree using ```place_seqs
 
 Remember what you name your output file, you'll need it soon! Also, you can use up to 4 threads on Amazon Cloud.
 
-**Question 2: What do the numbers in the tree file refer to?**
+**Question 2: Nodes in .tre output file are in the format X:Y. What do the two numbers mean?**
 
 ## Hidden-state prediction
 
