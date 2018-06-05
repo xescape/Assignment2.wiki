@@ -57,7 +57,7 @@ Next, we will be predicting the metagenomes of each sample from the predicted ge
 
 **Question 4: What is in each of the output files?**
 
-**Question 5: Which sample appears to have the highest capacity for the EC family 1.1.1.110?**
+**Question 5: Which sample appears to have the highest capacity for the EC family 1.1.1.108?**
 
 ## Pathway inference
 
