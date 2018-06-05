@@ -25,7 +25,7 @@ Similar to the Module 3 Lab, we have two starting files
 
 These two files can be downloaded using the following command:
 ```
-wget [url]()
+wget [url]
 ```
 Note that this will download a compressed file to your current folder, so navigate to your working directory first. The files can be extracted with the following command:
 
@@ -37,8 +37,7 @@ tar -xzf input.tar.gz
 
 ## Read placement
 
-First, we will be placing our ASBs within the reference tree using ```place_seqs.py```. The parameters required can be found with:
-*```place_seqs.py --help```
+First, we will be placing our ASBs within the reference tree using ```place_seqs.py```. The parameters required can be found with ```place_seqs.py --help```
 
 Remember what you name your output file, you'll need it soon! Also, you can use up to 4 threads on Amazon Cloud.
 
